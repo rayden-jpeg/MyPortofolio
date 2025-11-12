@@ -1,0 +1,21 @@
+{
+  "profile": {
+    "name": "Rayden Vigo Avogadro Loing",
+    "title": "Full Stack Developer",
+    "tagline": "Passionate about creating beautiful and functional web applications",
+    "email": "raydenvigo@gmail.com",
+    "phone": "+62 821-8996-1093",
+    "location": "Manado, Indonesia",
+    "github": "https://github.com/rayden-jpeg",
+    "avatar": "IMG_20241005_142325.jpg"
+  },
+  "about": {
+    "description": "Saya adalah seorang Full Stack Developer yang memiliki beberapa pengalaman dalam membangun aplikasi web modern. Saya memiliki keahlian dalam React, Node.js, dan berbagai teknologi web terkini. Saya senang belajar hal baru dan selalu berusaha menulis kode yang bersih dan efisien.",
+    "highlights": [
+      "Masih seorang yang tergolong baru dalam web development",
+      "Memiliki keahlian dalam React dan JavaScript modern",
+      "Passionate tentang design UI/UX",
+      "Fast learner dan bisa bekerja dalam tim"
+    ]
+  }
+}
